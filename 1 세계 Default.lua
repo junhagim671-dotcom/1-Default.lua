@@ -1,4 +1,4 @@
--- 이 스크립트 개발에 큰 도움을 주신 누크 (nuguseyo_12)님께 감사를 드립니다
+
 if game.Players.LocalPlayer.Character then
     game.Players.LocalPlayer.Character.Humanoid.PlatformStand = false -- 굳음 해제
 end
